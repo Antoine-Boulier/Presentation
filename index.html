@@ -215,22 +215,41 @@
       </div>
     </section>
 
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Référentiel de Compétences — BUT R&T</h2>
-        <p>Sélectionnez un apprentissage critique (AC) pour consulter les réalisations techniques et le bilan associé.</p>
-      </div>
+<!-- Portfolio Section -->
+<section id="portfolio" class="portfolio section">
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Référentiel de Compétences — BUT R&T</h2>
+    <p>Sélectionnez un apprentissage critique (AC) pour consulter les réalisations techniques et le bilan associé.</p>
+  </div>
 
-      <div class="container">
-        <div class="row gy-4">
+  <div class="container">
+    <div class="row gy-4">
 
-          <div class="col-12" data-aos="fade-up">
-            <div class="comp-box border-admin">
-              <div class="comp-title text-danger mb-3">
-                <i class="bi bi-hdd-network"></i>
-                <h3 class="d-inline ms-2 text-danger">Administrer</h3>
-              </div>
+      <div class="col-12" data-aos="fade-up">
+        <div class="comp-box border-admin">
+          <div class="comp-title text-danger mb-3">
+            <i class="bi bi-hdd-network"></i>
+            <h3 class="d-inline ms-2 text-danger">Administrer</h3>
+          </div>
+      
+          <!-- Barre des 3 boutons de niveaux sur toute la largeur -->
+          <div class="d-flex flex-column align-items-stretch gap-2 mb-3">
+            <button class="btn btn-danger w-100 text-start" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAdminN1" aria-expanded="false" aria-controls="collapseAdminN1">
+              Niveau 1 — Assister l'administrateur du réseau
+            </button>
+            <button class="btn btn-danger w-100 text-start" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAdminN2" aria-expanded="false" aria-controls="collapseAdminN2">
+              Niveau 2 — Administrer un réseau
+            </button>
+            <button class="btn btn-danger w-100 text-start" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAdminN3" aria-expanded="false" aria-controls="collapseAdminN3">
+              Niveau 3 — Concevoir un réseau
+            </button>
+          </div>
+      
+          <!-- Conteneur parent pour qu'un seul niveau s'ouvre à la fois -->
+          <div id="accordionAdmin">
+            
+            <!-- NIVEAU 1 (AC 11.XX) -->
+            <div class="collapse" id="collapseAdminN1" data-bs-parent="#accordionAdmin">
               <div class="ac-container vertical-ac">
                 <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal1101">AC 11.01 — Maîtriser les lois fondamentales de l'électricité afin d'intervenir sur des équipements de réseaux et télécommunications.</button>
                 <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal1102">AC 11.02 — Comprendre l'architecture et les fondements des systèmes numériques, les principes du codage de l'information, des communications et de l'Internet.</button>
@@ -240,14 +259,60 @@
                 <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal1106">AC 11.06 — Installer un poste client, expliquer la procédure mise en place.</button>
               </div>
             </div>
-          </div>
-
-          <div class="col-12" data-aos="fade-up">
-            <div class="comp-box border-connect">
-              <div class="comp-title text-warning mb-3">
-                <i class="bi bi-plugin"></i>
-                <h3 class="d-inline ms-2 text-warning">Connecter</h3>
+      
+            <!-- NIVEAU 2 (AC 21.XX) -->
+            <div class="collapse" id="collapseAdminN2" data-bs-parent="#accordionAdmin">
+              <div class="ac-container vertical-ac">
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2101">AC 21.01 — Configurer et dépanner le routage dynamique dans un réseau.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2102">AC 21.02 — Configurer et expliquer une politique simple de QoS et les fonctions de base de la sécurité d'un réseau.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2103">AC 21.03 — Déployer des postes clients et des solutions virtualisées adaptées à une solution donnée.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2104">AC 21.04 — Déployer des services réseaux avancés.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2105">AC 21.05 — Identifier les réseaux opérateurs et l'architecture d'Internet.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2106">AC 21.06 — Travailler en équipe pour développer ses compétences professionnelles.</button>
               </div>
+            </div>
+      
+            <!-- NIVEAU 3 (AC 31.XX) -->
+            <div class="collapse" id="collapseAdminN3" data-bs-parent="#accordionAdmin">
+              <div class="ac-container vertical-ac">
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3101">AC 31.01 — Concevoir un projet de réseau informatique d'une entreprise en intégrant les problématiques de haute disponibilité, de QoS, de sécurité et de supervision.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3102">AC 31.02 — Réaliser la documentation technique de ce projet.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3103">AC 31.03 — Réaliser une maquette de démonstration du projet.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3104">AC 31.04 — Défendre / Argumenter un projet.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3105">AC 31.05 — Communiquer avec les acteurs du projet.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3106">AC 31.06 — Gérer le projet et les différentes étapes de sa mise en œuvre en respectant les délais.</button>
+              </div>
+            </div>
+      
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12" data-aos="fade-up">
+        <div class="comp-box border-connect">
+          <div class="comp-title mb-3" style="color: #fd7e14;">
+            <i class="bi bi-plugin"></i>
+            <h3 class="d-inline ms-2" style="color: #fd7e14;">Connecter</h3>
+          </div>
+      
+          <!-- Barre des 3 boutons de niveaux sur toute la largeur -->
+          <div class="d-flex flex-column align-items-stretch gap-2 mb-3">
+            <button class="btn w-100 text-start" style="background-color: #fd7e14; border-color: #fd7e14; color: #fff;" type="button" data-bs-toggle="collapse" data-bs-target="#collapseConnectN1" aria-expanded="false" aria-controls="collapseConnectN1">
+              Niveau 1 - Découvrir les transmissions et la ToIP
+            </button>
+            <button class="btn w-100 text-start" style="background-color: #fd7e14; border-color: #fd7e14; color: #fff;" type="button" data-bs-toggle="collapse" data-bs-target="#collapseConnectN2" aria-expanded="false" aria-controls="collapseConnectN2">
+              Niveau 2 - Maîtriser les différentes composantes des solutions de connexion des entreprises et des usagers
+            </button>
+            <button class="btn w-100 text-start" style="background-color: #fd7e14; border-color: #fd7e14; color: #fff;" type="button" data-bs-toggle="collapse" data-bs-target="#collapseConnectN3" aria-expanded="false" aria-controls="collapseConnectN3">
+              Niveau 3 — Déployer une solution de connexion ou de communication sur IP
+            </button>
+          </div>
+      
+          <!-- Conteneur parent pour qu'un seul niveau s'ouvre à la fois -->
+          <div id="accordionConnect">
+      
+            <!-- NIVEAU 1 (AC 12.XX) -->
+            <div class="collapse" id="collapseConnectN1" data-bs-parent="#accordionConnect">
               <div class="ac-container vertical-ac">
                 <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal1201">AC 12.01 — Mesurer, analyser et commenter les signaux.</button>
                 <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal1202">AC 12.02 — Caractériser des systèmes de transmissions élémentaires et découvrir la modélisation mathématique de leur fonctionnement.</button>
@@ -256,14 +321,58 @@
                 <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal1205">AC 12.05 — Communiquer avec un tiers (client, collaborateur...) et adapter son discours et sa langue à son interlocuteur.</button>
               </div>
             </div>
-          </div>
-
-          <div class="col-12" data-aos="fade-up">
-            <div class="comp-box border-program">
-              <div class="comp-title text-info mb-3">
-                <i class="bi bi-code-slash"></i>
-                <h3 class="d-inline ms-2 text-info">Programmer</h3>
+      
+            <!-- NIVEAU 2 (AC 22.XX) -->
+            <div class="collapse" id="collapseConnectN2" data-bs-parent="#accordionConnect">
+              <div class="ac-container vertical-ac">
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2201">AC 22.01 — Déployer et caractériser des systèmes de transmissions complexes.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2202">AC 22.02 — Mettre en place un accès distant sécurisé.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2203">AC 22.03 — Mettre en place une connexion multi-site via un réseau opérateur.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2204">AC 22.04 — Déployer des réseaux d'accès des opérateurs.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2205">AC 22.05 — Capacité à questionner un cahier des charges RT.</button>
               </div>
+            </div>
+      
+            <!-- NIVEAU 3 (AC 32.XX) -->
+            <div class="collapse" id="collapseConnectN3" data-bs-parent="#accordionConnect">
+              <div class="ac-container vertical-ac">
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3201">AC 32.01 — Déployer un système de communication pour l'entreprise.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3202">AC 32.02 — Déployer un réseau d'accès sans fil pour le réseau d'entreprise en intégrant les enjeux de la sécurité.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3203">AC 32.03 — Déployer un réseau d'accès fixe ou mobile pour un opérateur de télécommunications en intégrant la sécurité.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3204">AC 32.04 — Permettre aux collaborateurs de se connecter de manière sécurisée au système d'information de l'entreprise.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3205">AC 32.05 — Collaborer en mode projet en français et en anglais.</button>
+              </div>
+            </div>
+      
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12" data-aos="fade-up">
+        <div class="comp-box border-program">
+          <div class="comp-title text-warning mb-3">
+            <i class="bi bi-code-slash"></i>
+            <h3 class="d-inline ms-2 text-warning">Programmer</h3>
+          </div>
+      
+          <!-- Barre des 3 boutons de niveaux sur toute la largeur -->
+          <div class="d-flex flex-column align-items-stretch gap-2 mb-3">
+            <button class="btn btn-warning w-100 text-start" type="button" data-bs-toggle="collapse" data-bs-target="#collapseProgramN1" aria-expanded="false" aria-controls="collapseProgramN1">
+              Niveau 1 — S'intégrer dans un service informatique
+            </button>
+            <button class="btn btn-warning w-100 text-start" type="button" data-bs-toggle="collapse" data-bs-target="#collapseProgramN2" aria-expanded="false" aria-controls="collapseProgramN2">
+              Niveau 2 — Développer une application R&T
+            </button>
+            <button class="btn btn-warning w-100 text-start" type="button" data-bs-toggle="collapse" data-bs-target="#collapseProgramN3" aria-expanded="false" aria-controls="collapseProgramN3">
+              Niveau 3 — Piloter un projet de développement d'une application R&T
+            </button>
+          </div>
+      
+          <!-- Conteneur parent pour qu'un seul niveau s'ouvre à la fois -->
+          <div id="accordionProgram">
+      
+            <!-- NIVEAU 1 (AC 13.XX) -->
+            <div class="collapse" id="collapseProgramN1" data-bs-parent="#accordionProgram">
               <div class="ac-container vertical-ac">
                 <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal1301">AC 13.01 — Utiliser un système informatique et ses outils.</button>
                 <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal1302">AC 13.02 — Lire, exécuter, corriger et modifier un programme.</button>
@@ -273,14 +382,56 @@
                 <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal1306">AC 13.06 — S'intégrer dans un environnement propice au développement et au travail collaboratif.</button>
               </div>
             </div>
-          </div>
-
-          <div class="col-12" data-aos="fade-up">
-            <div class="comp-box border-securiser">
-              <div class="comp-title text-success mb-3">
-                <i class="bi bi-shield-lock"></i>
-                <h3 class="d-inline ms-2 text-success">Sécuriser</h3>
+      
+            <!-- NIVEAU 2 (AC 23.XX) -->
+            <div class="collapse" id="collapseProgramN2" data-bs-parent="#accordionProgram">
+              <div class="ac-container vertical-ac">
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2301">AC 23.01 — Automatiser l'administration système avec des scripts.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2302">AC 23.02 — Développer une application à partir d'un cahier des charges donné, pour le Web ou les périphériques mobiles.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2303">AC 23.03 — Utiliser un protocole réseau pour programmer une application client/serveur.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2304">AC 23.04 — Installer, administrer un système de gestion de données.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2305">AC 23.05 — Accéder à un ensemble de données depuis une application et/ou un site Web.</button>
               </div>
+            </div>
+      
+            <!-- NIVEAU 3 (AC 33.XX) -->
+            <div class="collapse" id="collapseProgramN3" data-bs-parent="#accordionProgram">
+              <div class="ac-container vertical-ac">
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3301">AC 33.01 — Élaborer les spécifications techniques et le cahier des charges d'une application informatique.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3302">AC 33.02 — Mettre en place un environnement de travail collaboratif.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3303">AC 33.03 — Participer à la formation des utilisateurs.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3304">AC 33.04 — Déployer et maintenir une solution informatique.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3305">AC 33.05 — S'informer sur les évolutions et les nouveautés technologiques.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3306">AC 33.06 — Sécuriser l'environnement numérique d'une application.</button>
+              </div>
+            </div>
+      
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12" data-aos="fade-up">
+        <div class="comp-box border-securiser">
+          <div class="comp-title text-success mb-3">
+            <i class="bi bi-shield-lock"></i>
+            <h3 class="d-inline ms-2 text-success">Sécuriser</h3>
+          </div>
+      
+          <!-- Barre des 2 boutons de niveaux sur toute la largeur -->
+          <div class="d-flex flex-column align-items-stretch gap-2 mb-3">
+            <button class="btn btn-success w-100 text-start" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSecuriserN2" aria-expanded="false" aria-controls="collapseSecuriserN2">
+              Niveau 1 — Sensibiliser aux vulnérabilités d'un système d'information et aux remédiations possibles
+            </button>
+            <button class="btn btn-success w-100 text-start" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSecuriserN3" aria-expanded="false" aria-controls="collapseSecuriserN3">
+              Niveau 2 — Mettre en oeuvre un système d'information sécurisé pour une petite structure
+            </button>
+          </div>
+      
+          <!-- Conteneur parent pour qu'un seul niveau s'ouvre à la fois -->
+          <div id="accordionSecuriser">
+      
+            <!-- NIVEAU 2 (AC 24.XXCyber) -->
+            <div class="collapse" id="collapseSecuriserN2" data-bs-parent="#accordionSecuriser">
               <div class="ac-container vertical-ac">
                 <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2401">AC 24.01Cyber — Connaître et utiliser les bonnes pratiques et les recommandations de cybersécurité.</button>
                 <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2402">AC 24.02Cyber — Mettre en œuvre les outils fondamentaux de sécurisation d'une infrastructure réseau.</button>
@@ -290,24 +441,66 @@
                 <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2406">AC 24.06Cyber — Comprendre des documents techniques en anglais.</button>
               </div>
             </div>
-          </div>
-
-          <div class="col-12" data-aos="fade-up">
-            <div class="comp-box border-surveiller">
-              <div class="comp-title text-primary mb-3">
-                <i class="bi bi-eye"></i>
-                <h3 class="d-inline ms-2 text-primary">Surveiller</h3>
+      
+            <!-- NIVEAU 3 (AC 34.XXCyber) -->
+            <div class="collapse" id="collapseSecuriserN3" data-bs-parent="#accordionSecuriser">
+              <div class="ac-container vertical-ac">
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3401">AC 34.01Cyber — Participer activement à une analyse de risque pour définir une politique de sécurité pour une petite structure.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3402">AC 34.02Cyber — Mettre en oeuvre des outils avancés de sécurisation d'une infrastructure de réseau.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3403">AC 34.03Cyber — Sécuriser les systèmes d'exploitation.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3404">AC 34.04Cyber — Proposer une architecture sécurisée de système d'information pour une petite structure.</button>
               </div>
+            </div>
+      
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12" data-aos="fade-up">
+        <div class="comp-box border-surveiller">
+          <div class="comp-title text-primary mb-3">
+            <i class="bi bi-eye"></i>
+            <h3 class="d-inline ms-2 text-primary">Surveiller</h3>
+          </div>
+      
+          <!-- Barre des 2 boutons de niveaux sur toute la largeur -->
+          <div class="d-flex flex-column align-items-stretch gap-2 mb-3">
+            <button class="btn btn-primary w-100 text-start" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSurveillerN2" aria-expanded="false" aria-controls="collapseSurveillerN2">
+              Niveau 1 — Prendre en main les outils de surveillance et de test du système d'information
+            </button>
+            <button class="btn btn-primary w-100 text-start" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSurveillerN3" aria-expanded="false" aria-controls="collapseSurveillerN3">
+              Niveau 2 — Mettre en oeuvre le système de surveillance d'incidents de sécurité
+            </button>
+          </div>
+      
+          <!-- Conteneur parent pour qu'un seul niveau s'ouvre à la fois -->
+          <div id="accordionSurveiller">
+      
+            <!-- NIVEAU 2 (AC 25.XXCyber) -->
+            <div class="collapse" id="collapseSurveillerN2" data-bs-parent="#accordionSurveiller">
               <div class="ac-container vertical-ac">
                 <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2501">AC 25.01Cyber — Administrer les protections contre les logiciels malveillants.</button>
                 <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal2502">AC 25.02Cyber — Prendre en main des outils de test de pénétration réseau/système.</button>
               </div>
             </div>
+      
+            <!-- NIVEAU 3 (AC 35.XXCyber) -->
+            <div class="collapse" id="collapseSurveillerN3" data-bs-parent="#accordionSurveiller">
+              <div class="ac-container vertical-ac">
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3501">AC 35.01Cyber — Surveiller l'activité du système d'information.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3502">AC 35.02Cyber — Appliquer une méthodologie de tests de pénétration.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3503">AC 35.03Cyber — Réagir face à un incident de sécurité.</button>
+                <button class="ac-link" data-bs-toggle="modal" data-bs-target="#modal3504">AC 35.04Cyber — Administrer les outils de surveillance du système d'information.</button>
+              </div>
+            </div>
+      
           </div>
-
         </div>
       </div>
-    </section>
+
+    </div>
+  </div>
+</section>
 
   </main>
 
